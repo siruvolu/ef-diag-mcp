@@ -11,7 +11,7 @@ Stop copying and pasting walls of `dotnet ef` terminal output into your coding a
 - **Zero-config:** Auto-detects your `.csproj` and startup project (or accepts explicit paths).
 
 ## Prerequisites
-- .NET 9 SDK or newer (rolls forward to newer major versions such as .NET 10)
+- .NET 10 SDK or newer (rolls forward to newer major versions)
 - `dotnet-ef` global tool (`dotnet tool install --global dotnet-ef`)
 
 ## Install
