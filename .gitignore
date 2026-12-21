@@ -1,0 +1,24 @@
+# Build outputs
+bin/
+obj/
+artifacts/
+*.nupkg
+*.snupkg
+
+# Test results
+TestResults/
+coverage*.xml
+coverage*.json
+*.trx
+
+# .NET user/local files
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
