@@ -14,11 +14,13 @@
     <ToolCommandName>ef-diag-mcp</ToolCommandName>
     <PackageId>EfDiagMcp</PackageId>
     <Version>0.1.0</Version>
-    <Authors>ef-diag-mcp Contributors</Authors>
+    <Authors>siruvolu</Authors>
     <Description>Read-only Entity Framework Core diagnostic MCP server for AI coding agents over stdio.</Description>
     <PackageTags>efcore;entity-framework;mcp;model-context-protocol;dotnet-tool;diagnostics</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/siruvolu/ef-diag-mcp</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/siruvolu/ef-diag-mcp</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);CS1591</NoWarn>
